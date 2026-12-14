@@ -14,10 +14,10 @@
 
 ## What it does
 
-- **Automated bulk downloads:** Scrape full-resolution images, videos, and GIFs from search terms, boards, sections, or user profiles.
-- **Smart visual matching:** Filter incoming pins against reference images using local AI embeddings or color palette similarity.
-- **Local duplicate prevention:** Track downloaded files in a local SQLite database to prevent redundant downloads across folders.
-- **Phone gallery streaming:** Stream and share downloaded media across your local Wi-Fi network by scanning a QR code.
+- **Bulk downloads:** Scrape full-resolution images, videos, and GIFs.
+- **Smart matching:** Filter pins by visual or color similarity.
+- **Duplicate prevention:** Track downloads with SQLite to avoid duplicates.
+- **Phone gallery:** Stream downloads to phones via QR code.
 
 ## Quick start
 
